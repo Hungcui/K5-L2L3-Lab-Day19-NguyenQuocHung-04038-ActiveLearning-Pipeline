@@ -6,7 +6,7 @@
   <image id="1" name="d19_007.jpg" width="480" height="300">
     <box label="car" xtl="113.00" ytl="138.00" xbr="171.00" ybr="177.00" occluded="0" z_order="0" />
     <box label="car" xtl="163.00" ytl="139.00" xbr="186.00" ybr="157.00" occluded="0" z_order="0" />
-    <box label="car" xtl="114.00" ytl="123.00" xbr="148.00" ybr="151.00" occluded="0" z_order="0" />
+    <box label="truck" xtl="114.00" ytl="123.00" xbr="148.00" ybr="151.00" occluded="0" z_order="0" />
   </image>
   <image id="2" name="d19_028.jpg" width="480" height="300">
     <box label="truck" xtl="156.00" ytl="138.00" xbr="181.00" ybr="158.00" occluded="0" z_order="0" />
